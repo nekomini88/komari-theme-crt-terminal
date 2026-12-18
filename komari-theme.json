@@ -1,0 +1,158 @@
+{
+  "name": "Komari CRT Terminal",
+  "short": "CRTTerminal",
+  "description": "CRT 终端主题 for Komari Monitor · 黑底 #050805 + 磷光绿 #33FF66 · 等宽字体、盒线框、扫描线辉光 · ASCII 进度条 [####......] · 状态绿/黄/红",
+  "version": "1.0.0",
+  "author": "Nekomini",
+  "url": "https://github.com/nekomini88/komari-theme-crt-terminal",
+  "preview": "dist/assets/preview.webp",
+  "configuration": {
+    "type": "managed",
+    "name": {
+      "en": "CRT Terminal Theme Settings",
+      "zh-CN": "CRT Terminal 主题设置",
+      "ja": "CRT Terminal テーマ設定"
+    },
+    "data": [
+      {
+        "name": {
+          "en": "Theme & Layout",
+          "zh-CN": "主题与布局",
+          "ja": "テーマとレイアウト"
+        },
+        "type": "title"
+      },
+      {
+        "key": "brandTitle",
+        "type": "string",
+        "default": "",
+        "name": {
+          "en": "Theme / Site Title",
+          "zh-CN": "主题名（顶部标题）",
+          "ja": "テーマ名 / サイトタイトル"
+        },
+        "help": {
+          "en": "Optional title shown in the top bar instead of the panel site name; leave empty to use the site name.",
+          "zh-CN": "可选：顶部标题栏显示的名称，覆盖面板站点名；留空则使用面板站点名。",
+          "ja": "トップバーに表示するタイトル。空の場合はサイト名を使用します。"
+        }
+      },
+      {
+        "key": "appearanceDefault",
+        "type": "select",
+        "options": "system,light,dark",
+        "default": "dark",
+        "name": {
+          "en": "Default Appearance",
+          "zh-CN": "默认深浅色",
+          "ja": "デフォルトの外観"
+        },
+        "help": {
+          "en": "Follow system appearance or force light/dark for first-time visitors.",
+          "zh-CN": "跟随系统，或为首次访问者固定 CRT 终端暗色 / 浅色外观；顶部仍可手动切换。",
+          "ja": "システムに従うか、初回訪問者向けにライト / ダークを固定します。"
+        }
+      },
+      {
+        "key": "defaultViewMode",
+        "type": "select",
+        "options": "grid,table",
+        "default": "grid",
+        "name": {
+          "en": "Default View",
+          "zh-CN": "默认视图",
+          "ja": "デフォルト表示"
+        },
+        "help": {
+          "en": "Default server list view when no local preference exists: grid cards or table.",
+          "zh-CN": "访客没有本地偏好时的服务器列表默认视图：卡片网格或表格。",
+          "ja": "ローカル設定がない場合のサーバー一覧の既定表示です。"
+        }
+      },
+      {
+        "key": "mainContentWidth",
+        "type": "number",
+        "default": 100,
+        "name": {
+          "en": "Main Content Max Width",
+          "zh-CN": "主要内容宽度",
+          "ja": "メインコンテンツの最大幅"
+        },
+        "help": {
+          "en": "Max width as a percentage of viewport width (vw); 100 = full width, capped at 1400px.",
+          "zh-CN": "最大宽度，单位为视口宽度的百分比（vw）；100 为全宽（最大 1400px）。",
+          "ja": "ビューポート幅に対するパーセント（vw）。100 で最大幅（1400px 上限）。"
+        }
+      },
+      {
+        "key": "showIpTagsInCard",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "en": "Show IP Tags in Card",
+          "zh-CN": "卡片显示 IP 标签",
+          "ja": "カードに IP タグを表示"
+        },
+        "help": {
+          "en": "Show IPv4/IPv6 partial address tags in the server list.",
+          "zh-CN": "在服务器列表中显示 IPv4/IPv6 部分地址标签（需在面板设置中开启向访客显示部分 IP）。",
+          "ja": "サーバー一覧に IPv4/IPv6 の部分アドレスを表示します。"
+        }
+      },
+      {
+        "key": "showServerListInDetails",
+        "type": "switch",
+        "default": true,
+        "name": {
+          "en": "Show Server List in Details",
+          "zh-CN": "详情页显示服务器列表",
+          "ja": "詳細ページにサーバー一覧を表示"
+        },
+        "help": {
+          "en": "Show the server list sidebar in the detail view on desktop.",
+          "zh-CN": "在桌面端详情页左侧显示服务器列表侧栏。",
+          "ja": "デスクトップの詳細ページにサーバー一覧のサイドバーを表示します。"
+        }
+      },
+      {
+        "key": "offlineServerPosition",
+        "type": "select",
+        "options": "First,Keep,Last",
+        "default": "Last",
+        "name": {
+          "en": "Offline Server Position",
+          "zh-CN": "离线节点位置",
+          "ja": "オフラインサーバーの位置"
+        },
+        "help": {
+          "en": "First: offline first; Keep: weight order; Last: offline servers last.",
+          "zh-CN": "First：离线排最前；Keep：按权重不区分在线；Last：离线排最后。",
+          "ja": "First: オフラインが先頭、Keep: 重み順、Last: オフラインを末尾。"
+        }
+      },
+      {
+        "name": {
+          "en": "Footer",
+          "zh-CN": "页脚",
+          "ja": "フッター"
+        },
+        "type": "title"
+      },
+      {
+        "key": "customFooterHtml",
+        "type": "richtext",
+        "default": "",
+        "name": {
+          "en": "Custom Footer HTML",
+          "zh-CN": "自定义页脚 HTML",
+          "ja": "カスタムフッター HTML"
+        },
+        "help": {
+          "en": "Optional HTML shown above the Powered by Komari Monitor line.",
+          "zh-CN": "可选页脚 HTML，显示在 Powered by Komari Monitor 上方。",
+          "ja": "Powered by Komari Monitor の上に表示する任意の HTML です。"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "theme": "CRT Terminal",
+  "version": "1.0.0",
+  "date": "2026-12-18",
+  "tool": "scripts/contrast-probe.js",
+  "viewport": "1600x1000",
+  "locale": "zh-CN",
+  "appearance": "dark",
+  "sweeps": 10,
+  "total_fails": 0,
+  "worst_fails": [],
+  "lowest_passing": [
+    {
+      "text": "...................",
+      "ratio": 5.59,
+      "need": 4.5,
+      "size": 16,
+      "cls": "crt-gauge-empty"
+    },
+    {
+      "text": ".................",
+      "ratio": 5.59,
+      "need": 4.5,
+      "size": 16,
+      "cls": "crt-gauge-empty"
+    },
+    {
+      "text": ".............",
+      "ratio": 5.59,
+      "need": 4.5,
+      "size": 12,
+      "cls": "crt-gauge-empty"
+    }
+  ],
+  "per_sweep": [
+    {
+      "sweep": 1,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 2,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 3,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 4,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 5,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 6,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 7,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 8,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 9,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    },
+    {
+      "sweep": 10,
+      "checked": 234,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "...................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        },
+        {
+          "text": ".................",
+          "ratio": 5.59,
+          "need": 4.5,
+          "size": 16,
+          "cls": "crt-gauge-empty"
+        }
+      ]
+    }
+  ]
+}

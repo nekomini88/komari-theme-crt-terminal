@@ -1,0 +1,72 @@
+/* CRT Terminal theme tokens — #050805 black glass + phosphor green #33FF66 */
+:root,
+.light,
+.dark {
+  --cr-font: "IBM Plex Mono", "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, "Noto Sans Mono CJK SC", monospace;
+  --cr-mono: "IBM Plex Mono", "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, "Noto Sans Mono CJK SC", monospace;
+
+  --cr-bg: #050805;
+  --cr-card: #06100a;
+  --cr-card-2: #08130c;
+  --cr-card-inset: #030703;
+  --cr-ink: #33ff66;
+  --cr-ink-2: #22cc55;
+  --cr-muted: #1fae4a;
+  --cr-placeholder: #1fae4a;
+  --cr-divider: rgba(51, 255, 102, 0.22);
+  --cr-ring-track: #123a20;
+
+  --cr-gold: #33ff66;
+  --cr-gold-ring: #33ff66;
+  --cr-gold-ring-soft: rgba(51, 255, 102, 0.55);
+  --cr-gold-ink: #33ff66;
+  --cr-gold-chip: rgba(51, 255, 102, 0.10);
+
+  --cr-mint: #33ff66;
+  --cr-mint-ring: #33ff66;
+  --cr-mint-ring-soft: rgba(51, 255, 102, 0.50);
+  --cr-mint-ink: #33ff66;
+  --cr-mint-chip: rgba(51, 255, 102, 0.08);
+
+  --cr-lavender: #33ff66;
+  --cr-lavender-ring: #33ff66;
+  --cr-lavender-ring-soft: rgba(51, 255, 102, 0.45);
+  --cr-lavender-ink: #33ff66;
+  --cr-lavender-chip: rgba(51, 255, 102, 0.08);
+
+  --cr-coral: #33ff66;
+  --cr-coral-ring: #33ff66;
+  --cr-coral-ring-soft: rgba(51, 255, 102, 0.60);
+  --cr-coral-ink: #33ff66;
+  --cr-coral-chip: rgba(51, 255, 102, 0.08);
+
+  --cr-green: #33ff66;
+  --cr-green-ink: #33ff66;
+  --cr-green-chip: rgba(51, 255, 102, 0.10);
+
+  --cr-action: #33ff66;
+  --cr-action-ink: #33ff66;
+  --cr-action-button: linear-gradient(180deg, #33ff66 0%, #1fd657 100%);
+  --cr-action-button-solid: #33ff66;
+  --cr-action-glow: rgba(51, 255, 102, 0.28);
+  --cr-deep-teal: #33ff66;
+
+  --cr-card-edge: linear-gradient(90deg, transparent, rgba(51, 255, 102, 0.35), transparent);
+  --cr-card-edge-opacity: 0.35;
+  --cr-card-halo: 0 0 22px rgba(51, 255, 102, 0.06);
+  --cr-radius-xl: 0px;
+
+  --cr-shadow-out: 0 0 0 1px rgba(51, 255, 102, 0.08), 0 0 22px rgba(51, 255, 102, 0.06);
+  --cr-shadow-out-sm: 0 0 14px rgba(51, 255, 102, 0.06);
+  --cr-shadow-out-xs: 0 0 8px rgba(51, 255, 102, 0.05);
+  --cr-shadow-hover: 0 0 26px rgba(51, 255, 102, 0.16);
+  --cr-shadow-in: inset 0 0 0 1px rgba(51, 255, 102, 0.16);
+  --cr-shadow-in-sm: inset 0 0 0 1px rgba(51, 255, 102, 0.14);
+  --cr-highlight: inset 0 0 0 1px rgba(51, 255, 102, 0.12);
+
+  --cr-bg-glow:
+    radial-gradient(60% 55% at 50% 0%, rgba(51, 255, 102, 0.055) 0%, transparent 70%),
+    radial-gradient(40% 45% at 100% 100%, rgba(51, 255, 102, 0.045) 0%, transparent 70%),
+    linear-gradient(180deg, #050805 0%, #050805 55%, #040704 100%);
+  --cr-scroll-thumb: rgba(51, 255, 102, 0.35);
+}
